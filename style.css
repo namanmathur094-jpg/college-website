@@ -1,0 +1,427 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #222;
+}
+
+
+/* HEADER */
+
+.header {
+    width: 100%;
+    min-height: 120px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 15px 7%;
+
+    background: white;
+
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+
+    animation: slideDown 1s ease;
+}
+
+
+.logo-box {
+    width: 90px;
+    height: 90px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.logo-box img {
+    width: 85px;
+    height: 85px;
+
+    object-fit: contain;
+}
+
+
+.college-info {
+    text-align: center;
+    flex: 1;
+}
+
+
+.college-info h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+
+.college-info h2 {
+    font-size: 21px;
+    color: #174ea6;
+    margin-bottom: 5px;
+}
+
+
+.college-info p {
+    color: #666;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 500px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 50px 20px;
+
+    background: linear-gradient(135deg, #174ea6, #5b8def);
+
+    color: white;
+}
+
+
+.hero-content {
+    max-width: 750px;
+
+    animation: fadeUp 1.2s ease;
+}
+
+
+.welcome {
+    letter-spacing: 4px;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+button {
+    margin-top: 30px;
+
+    padding: 14px 30px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: white;
+    color: #174ea6;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+
+/* ABOUT */
+
+.about {
+    max-width: 900px;
+
+    margin: 60px auto;
+
+    padding: 40px;
+
+    background: white;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+
+.about h2 {
+    color: #174ea6;
+
+    margin-bottom: 20px;
+
+    font-size: 30px;
+}
+
+
+.about p {
+    line-height: 1.8;
+    color: #555;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+
+    padding: 25px;
+
+    background: #111;
+
+    color: white;
+}
+
+
+/* ANIMATIONS */
+
+@keyframes slideDown {
+
+    from {
+        transform: translateY(-100px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+}
+
+
+@keyframes fadeUp {
+
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .college-info h1 {
+        font-size: 22px;
+    }
+
+    .college-info h2 {
+        font-size: 17px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+}
+/* ============================= */
+/* FACULTY SECTION */
+/* ============================= */
+
+.faculty-section {
+    padding: 90px 7%;
+    background: #f5f8ff;
+}
+
+.faculty-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: auto;
+    margin-bottom: 55px;
+}
+
+.faculty-heading span {
+    color: #174ea6;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.faculty-heading h2 {
+    font-size: 42px;
+    margin: 12px 0;
+    color: #172033;
+}
+
+.faculty-heading p {
+    color: #667085;
+    line-height: 1.7;
+}
+
+
+/* TEACHER GRID */
+
+.faculty-container {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+}
+
+
+/* CARD */
+
+.faculty-card {
+    background: white;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    text-align: center;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+
+    transition: all 0.4s ease;
+
+    border: 1px solid #e8edf5;
+}
+
+.faculty-card:hover {
+    transform: translateY(-12px);
+
+    box-shadow: 0 20px 45px rgba(23,78,166,0.18);
+}
+
+
+/* IMAGE */
+
+.teacher-image {
+    padding-top: 28px;
+}
+
+.teacher-image img {
+    width: 145px;
+    height: 145px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 5px solid #e8efff;
+
+    transition: 0.4s;
+}
+
+.faculty-card:hover .teacher-image img {
+    transform: scale(1.06);
+
+    border-color: #174ea6;
+}
+
+
+/* INFORMATION */
+
+.teacher-info {
+    padding: 20px 25px 30px;
+}
+
+.teacher-info h3 {
+    font-size: 21px;
+
+    color: #172033;
+
+    margin-bottom: 7px;
+}
+
+.designation {
+    display: inline-block;
+
+    color: #174ea6;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    margin-bottom: 18px;
+}
+
+
+/* SUBJECT */
+
+.subject {
+    background: #f1f5ff;
+
+    padding: 10px;
+
+    border-radius: 10px;
+
+    color: #333;
+
+    margin-bottom: 15px;
+
+    font-size: 14px;
+}
+
+.subject strong {
+    color: #174ea6;
+}
+
+
+/* INTRO */
+
+.teacher-info p {
+    color: #667085;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .faculty-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .faculty-container {
+        grid-template-columns: 1fr;
+    }
+
+    .faculty-heading h2 {
+        font-size: 32px;
+    }
+
+}

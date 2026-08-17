@@ -1,0 +1,421 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #eef4ff, #ffffff, #eef6ff);
+    color: #172033;
+}
+
+
+/* ================= HEADER ================= */
+
+.faculty-header {
+    background: linear-gradient(135deg, #092b57, #174ea6, #3478d4);
+    color: white;
+    padding: 35px 7%;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 8px 25px rgba(23, 78, 166, 0.25);
+}
+
+.faculty-header h1 {
+    font-size: 38px;
+    margin: 8px 0;
+}
+
+.faculty-header p {
+    color: #dce9ff;
+    font-size: 16px;
+}
+
+.faculty-header span {
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: #cfe0ff;
+}
+
+
+/* BACK BUTTON */
+
+.back-btn {
+    position: absolute;
+    left: 7%;
+    top: 35px;
+
+    color: white;
+    text-decoration: none;
+
+    padding: 10px 20px;
+
+    border: 1px solid rgba(255,255,255,0.6);
+    border-radius: 30px;
+
+    background: rgba(255,255,255,0.1);
+
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: white;
+    color: #174ea6;
+}
+
+
+/* ================= MAIN ================= */
+
+.faculty-page {
+    padding: 80px 7%;
+}
+
+
+/* HEADING */
+
+.faculty-heading {
+    max-width: 750px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.faculty-heading span {
+    display: inline-block;
+
+    color: #174ea6;
+    background: #e1ecff;
+
+    padding: 8px 18px;
+
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
+
+.faculty-heading h2 {
+    font-size: 44px;
+    margin: 18px 0 12px;
+
+    background: linear-gradient(
+        90deg,
+        #092b57,
+        #174ea6,
+        #3b82f6
+    );
+
+   background-clip: text;
+-webkit-background-clip: text;
+
+color: transparent;
+-webkit-text-fill-color: transparent;
+}
+
+.faculty-heading p {
+    color: #667085;
+    line-height: 1.8;
+}
+
+
+/* ================= TEACHERS ================= */
+
+.faculty-container {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 30px;
+}
+
+
+/* ================= CARD ================= */
+
+.faculty-card {
+    position: relative;
+
+    background: white;
+
+    border-radius: 22px;
+
+    padding: 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+
+    border: 1px solid #dce7f7;
+
+    box-shadow: 0 10px 30px rgba(23,78,166,0.10);
+
+    overflow: hidden;
+
+    transition: 0.4s ease;
+}
+
+
+/* TOP LINE */
+
+.faculty-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 5px;
+
+    background: linear-gradient(
+        90deg,
+        #092b57,
+        #174ea6,
+        #4b91ff
+    );
+}
+
+
+/* HOVER */
+
+.faculty-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow: 0 20px 45px rgba(23,78,166,0.20);
+}
+
+
+/* ================= PHOTO ================= */
+
+.teacher-image {
+    flex-shrink: 0;
+
+    width: 145px;
+    height: 170px;
+
+    padding: 6px;
+
+    background: linear-gradient(
+        135deg,
+        #dceaff,
+        #ffffff,
+        #c6dcff
+    );
+
+    border-radius: 18px;
+
+    box-shadow: 0 8px 20px rgba(23,78,166,0.15);
+}
+
+.teacher-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 14px;
+
+    display: block;
+
+    transition: 0.4s;
+}
+
+.faculty-card:hover .teacher-image img {
+    transform: scale(1.04);
+}
+
+
+/* ================= INFO ================= */
+
+.teacher-info {
+    flex: 1;
+}
+
+.teacher-info h3 {
+    font-size: 22px;
+    margin: 8px 0;
+    color: #172033;
+}
+
+.faculty-number {
+    font-size: 11px;
+
+    color: #174ea6;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
+
+.designation {
+    display: inline-block;
+
+    background: #e8f0ff;
+
+    color: #174ea6;
+
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    margin-bottom: 12px;
+}
+
+
+/* SUBJECT */
+
+.subject {
+    background: #f2f6ff;
+
+    color: #4b5563;
+
+    padding: 9px 11px;
+
+    border-radius: 9px;
+
+    font-size: 13px;
+
+    margin-bottom: 12px;
+}
+
+.subject strong {
+    color: #174ea6;
+}
+
+
+/* INTRO */
+
+.teacher-info p {
+    color: #667085;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    margin-top: 40px;
+
+    padding: 25px;
+
+    text-align: center;
+
+    color: white;
+
+    background: linear-gradient(
+        135deg,
+        #092b57,
+        #174ea6
+    );
+}
+
+footer p {
+    font-size: 14px;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+
+    .faculty-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .faculty-header {
+        padding: 80px 20px 30px;
+    }
+
+    .faculty-header h1 {
+        font-size: 30px;
+    }
+
+    .back-btn {
+        top: 20px;
+        left: 20px;
+    }
+
+    .faculty-page {
+        padding: 55px 18px;
+    }
+
+    .faculty-heading h2 {
+        font-size: 32px;
+    }
+
+    .faculty-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .teacher-image {
+        width: 150px;
+        height: 175px;
+    }
+
+    .subject {
+        text-align: left;
+    }
+
+}
+/* MY PROFILE BUTTON */
+
+.next-page {
+    text-align: center;
+    margin: 70px auto 30px;
+    padding: 35px 20px;
+}
+
+.next-page p {
+    color: #667085;
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+.next-btn {
+    display: inline-block;
+    padding: 14px 32px;
+
+    background: linear-gradient(
+        135deg,
+        #0b2d5c,
+        #2878e8
+    );
+
+    color: white;
+    text-decoration: none;
+
+    border-radius: 30px;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    box-shadow: 0 10px 25px rgba(23, 78, 166, 0.25);
+
+    transition: 0.3s ease;
+}
+
+.next-btn:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 15px 30px rgba(23, 78, 166, 0.35);
+}

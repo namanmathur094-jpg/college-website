@@ -1,0 +1,660 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #fffaf2;
+    color: #29201c;
+}
+
+
+/* NAVBAR */
+
+.event-nav {
+    height: 75px;
+    padding: 0 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: white;
+
+    box-shadow: 0 5px 25px rgba(0,0,0,.08);
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+}
+
+.event-logo {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: linear-gradient(135deg,#ff7b00,#e63946);
+
+    color: white;
+
+    font-weight: 800;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #554b45;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: #e85d04;
+}
+
+
+/* HERO */
+
+.diwali-hero {
+    min-height: 680px;
+
+    padding: 80px 9%;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: 70px;
+
+    background:
+        radial-gradient(circle at 15% 20%,#ffe4a3,transparent 28%),
+        radial-gradient(circle at 90% 80%,#ffd6c2,transparent 30%),
+        #fffaf2;
+}
+
+.hero-content {
+    max-width: 620px;
+}
+
+.event-label {
+    display: inline-block;
+
+    padding: 8px 16px;
+
+    border-radius: 30px;
+
+    background: #fff0d2;
+
+    color: #d35400;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+}
+
+.hero-content h1 {
+    margin: 22px 0;
+
+    font-size: 58px;
+
+    line-height: 1.05;
+}
+
+.hero-content h1 span {
+    display: block;
+
+    background: linear-gradient(
+        90deg,
+        #ff7b00,
+        #e63946,
+        #c9184a
+    );
+
+    background-clip: text;
+
+    color: transparent;
+}
+
+.hero-content > p {
+    color: #716861;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+}
+
+
+/* ACHIEVEMENT */
+
+.achievement-badge,
+.organizer {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    margin-top: 25px;
+
+    padding: 14px 20px;
+
+    background: white;
+
+    border-radius: 18px;
+
+    box-shadow: 0 12px 30px rgba(0,0,0,.08);
+}
+
+.achievement-badge {
+    border-left: 5px solid #ffb703;
+}
+
+.organizer {
+    margin-left: 10px;
+
+    border-left: 5px solid #e85d04;
+}
+
+.trophy {
+    font-size: 32px;
+}
+
+.achievement-badge small,
+.organizer small {
+    display: block;
+
+    font-size: 9px;
+
+    color: #888;
+
+    letter-spacing: 1.5px;
+}
+
+.achievement-badge strong {
+    color: #d99300;
+
+    font-size: 19px;
+}
+
+.organizer strong {
+    color: #d35400;
+
+    font-size: 17px;
+}
+
+
+/* PHOTO */
+
+.event-photo {
+    position: relative;
+
+    padding: 14px;
+
+    background: white;
+
+    border-radius: 28px;
+
+    box-shadow: 0 25px 60px rgba(0,0,0,.14);
+
+    transform: rotate(-2deg);
+}
+
+.event-photo img {
+    display: block;
+
+    width: 100%;
+
+    height: 470px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+}
+
+
+/* DIYAS */
+
+.diya {
+    position: absolute;
+
+    font-size: 45px;
+
+    z-index: 5;
+}
+
+.diya-one {
+    top: -35px;
+    left: -25px;
+}
+
+.diya-two {
+    bottom: -35px;
+    right: -25px;
+}
+
+
+/* GENERAL */
+
+.event-section,
+.performance-section,
+.highlights-section {
+    padding: 90px 9%;
+}
+
+.section-heading {
+    text-align: center;
+
+    margin-bottom: 50px;
+}
+
+.section-heading span {
+    color: #e85d04;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    margin-top: 12px;
+
+    font-size: 39px;
+}
+
+
+/* ABOUT */
+
+.event-about {
+    max-width: 950px;
+
+    margin: auto;
+
+    padding: 40px;
+
+    background: white;
+
+    border-radius: 22px;
+
+    box-shadow: 0 10px 35px rgba(0,0,0,.07);
+
+    border-top: 4px solid #ff9f1c;
+}
+
+.event-about p {
+    margin-bottom: 18px;
+
+    color: #6d625b;
+
+    line-height: 1.9;
+}
+
+.event-about p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* PERFORMANCE */
+
+.performance-section {
+    background: #fff0d9;
+}
+
+.performance-card {
+    max-width: 1050px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 1.2fr 1fr;
+
+    gap: 40px;
+
+    align-items: center;
+
+    padding: 30px;
+
+    background: white;
+
+    border-radius: 25px;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,.08);
+}
+
+.performance-image img {
+    width: 100%;
+
+    height: 400px;
+
+    object-fit: cover;
+
+    border-radius: 18px;
+}
+
+.performance-info {
+    padding: 20px;
+}
+
+.dance-icon {
+    font-size: 45px;
+
+    margin-bottom: 15px;
+}
+
+.performance-info h3 {
+    font-size: 30px;
+
+    margin-bottom: 15px;
+}
+
+.performance-info > p {
+    color: #6d625b;
+
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+}
+
+
+/* WINNER BOX */
+
+.winner-box {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 18px;
+
+    background: #fff6dc;
+
+    border: 1px solid #f3d486;
+
+    border-radius: 15px;
+}
+
+.winner-box > span {
+    font-size: 30px;
+}
+
+.winner-box small {
+    display: block;
+
+    color: #888;
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+}
+
+.winner-box strong {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #d99300;
+
+    font-size: 20px;
+}
+
+
+/* HIGHLIGHTS */
+
+.highlights-section {
+    background: white;
+}
+
+.highlight-grid {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4,1fr);
+
+    gap: 20px;
+}
+
+.highlight-card {
+    padding: 30px 20px;
+
+    text-align: center;
+
+    background: #fffaf2;
+
+    border: 1px solid #f0dfd0;
+
+    border-radius: 20px;
+
+    transition: .3s;
+}
+
+.highlight-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 30px rgba(232,93,4,.12);
+
+    border-color: #ff9f1c;
+}
+
+.highlight-card div {
+    font-size: 38px;
+
+    margin-bottom: 15px;
+}
+
+.highlight-card h3 {
+    margin-bottom: 10px;
+}
+
+.highlight-card p {
+    color: #777;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+/* WINNER SECTION */
+
+.winner-section {
+    padding: 90px 20px;
+
+    text-align: center;
+
+    background:
+        radial-gradient(circle at center,#ffcf70,transparent 30%),
+        linear-gradient(135deg,#e85d04,#e63946);
+
+    color: white;
+}
+
+.winner-section span {
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    font-weight: 800;
+}
+
+.winner-section h2 {
+    margin: 15px 0;
+
+    font-size: 52px;
+}
+
+.winner-section p {
+    max-width: 650px;
+
+    margin: auto;
+
+    line-height: 1.8;
+
+    color: #fff4df;
+}
+
+
+/* NAVIGATION */
+
+.event-navigation {
+    padding: 50px 8%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background: #fffaf2;
+}
+
+.back-btn,
+.next-btn {
+    padding: 13px 25px;
+
+    border-radius: 30px;
+
+    text-decoration: none;
+
+    font-weight: 700;
+
+    transition: .3s;
+}
+
+.back-btn {
+    color: #e85d04;
+
+    border: 1px solid #e85d04;
+
+    background: white;
+}
+
+.next-btn {
+    color: white;
+
+    background: linear-gradient(135deg,#e85d04,#e63946);
+}
+
+.back-btn:hover,
+.next-btn:hover {
+    transform: translateY(-4px);
+}
+
+
+/* FOOTER */
+
+footer {
+    padding: 35px 20px;
+
+    text-align: center;
+
+    background: #241a17;
+
+    color: white;
+}
+
+footer p {
+    color: #d9cbc5;
+
+    font-size: 14px;
+}
+
+.copyright {
+    margin-top: 12px;
+
+    font-size: 12px;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:900px) {
+
+    .diwali-hero {
+        grid-template-columns: 1fr;
+
+        text-align: center;
+
+        padding: 70px 7%;
+    }
+
+    .hero-content {
+        margin: auto;
+    }
+
+    .event-photo {
+        max-width: 600px;
+
+        margin: auto;
+    }
+
+    .performance-card {
+        grid-template-columns: 1fr;
+    }
+
+    .highlight-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+
+@media(max-width:600px) {
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .highlight-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .event-navigation {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    .achievement-badge,
+    .organizer {
+        margin-left: 0;
+    }
+}

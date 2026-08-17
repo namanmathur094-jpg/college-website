@@ -1,0 +1,740 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #fffaf7;
+    color: #252525;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.event-nav {
+    height: 75px;
+
+    padding: 0 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #ffffff;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+}
+
+.event-logo {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 14px;
+
+    background: linear-gradient(
+        135deg,
+        #e63946,
+        #ff7b54
+    );
+
+    color: white;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+
+    color: #444;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #e63946;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.event-hero {
+    min-height: 650px;
+
+    padding: 80px 9%;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: 70px;
+
+    background:
+        radial-gradient(
+            circle at 10% 20%,
+            #ffe0d2,
+            transparent 28%
+        ),
+        radial-gradient(
+            circle at 90% 80%,
+            #ffe4a8,
+            transparent 30%
+        ),
+        #fffaf7;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.event-label {
+    display: inline-block;
+
+    padding: 8px 16px;
+
+    border-radius: 30px;
+
+    background: #ffe7df;
+
+    color: #d92f45;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+}
+
+.hero-content h1 {
+    margin: 22px 0;
+
+    font-size: 58px;
+
+    line-height: 1.05;
+
+    color: #222;
+}
+
+.hero-content h1 span {
+    display: block;
+
+    background: linear-gradient(
+        90deg,
+        #e63946,
+        #f77f00,
+        #e9a900
+    );
+
+    background-clip: text;
+
+    color: transparent;
+}
+
+.hero-content > p {
+    max-width: 580px;
+
+    color: #666;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================
+   ACHIEVEMENT BADGE
+========================= */
+
+.achievement-badge {
+    margin-top: 30px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 15px 22px;
+
+    background: white;
+
+    border-radius: 18px;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.09);
+
+    border-left: 5px solid #e9a900;
+}
+
+.trophy {
+    font-size: 35px;
+}
+
+.achievement-badge small {
+    display: block;
+
+    color: #888;
+
+    font-size: 10px;
+
+    letter-spacing: 1.5px;
+}
+
+.achievement-badge strong {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #d99000;
+
+    font-size: 20px;
+}
+
+
+/* =========================
+   EVENT IMAGE
+========================= */
+
+.event-image-box {
+    position: relative;
+
+    padding: 14px;
+
+    background: white;
+
+    border-radius: 28px;
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.13);
+
+    transform: rotate(2deg);
+}
+
+.event-image-box img {
+    display: block;
+
+    width: 100%;
+
+    max-height: 470px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+}
+
+
+/* Rangoli decoration */
+
+.rangoli-decoration {
+    position: absolute;
+
+    width: 70px;
+    height: 70px;
+
+    top: -30px;
+    right: -30px;
+
+    border-radius: 50%;
+
+    background:
+        repeating-conic-gradient(
+            from 0deg,
+            #e63946 0deg 30deg,
+            #f77f00 30deg 60deg,
+            #e9a900 60deg 90deg,
+            #9b5de5 90deg 120deg
+        );
+
+    z-index: -1;
+}
+
+
+/* =========================
+   GENERAL SECTION
+========================= */
+
+.event-section,
+.creation-section,
+.highlights-section {
+    padding: 90px 9%;
+}
+
+.section-heading {
+    text-align: center;
+
+    margin-bottom: 50px;
+}
+
+.section-heading span {
+    color: #e63946;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    margin-top: 12px;
+
+    font-size: 40px;
+
+    color: #222;
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.event-about {
+    max-width: 950px;
+
+    margin: auto;
+
+    padding: 40px;
+
+    background: white;
+
+    border-radius: 22px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.07);
+
+    border-top: 4px solid #f77f00;
+}
+
+.event-about p {
+    margin-bottom: 18px;
+
+    color: #626262;
+
+    line-height: 1.9;
+
+    font-size: 16px;
+}
+
+.event-about p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================
+   CREATION SECTION
+========================= */
+
+.creation-section {
+    background: #fff1eb;
+}
+
+.creation-card {
+    max-width: 1050px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 1.2fr 1fr;
+
+    gap: 40px;
+
+    align-items: center;
+
+    padding: 30px;
+
+    background: white;
+
+    border-radius: 25px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.creation-image img {
+    width: 100%;
+
+    height: 400px;
+
+    object-fit: cover;
+
+    border-radius: 18px;
+}
+
+.creation-info {
+    padding: 20px;
+}
+
+.creation-icon {
+    font-size: 45px;
+
+    margin-bottom: 15px;
+}
+
+.creation-info h3 {
+    font-size: 30px;
+
+    margin-bottom: 15px;
+}
+
+.creation-info > p {
+    color: #666;
+
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   ACHIEVEMENT
+========================= */
+
+.achievement {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 18px;
+
+    border-radius: 15px;
+
+    background: #fff6dc;
+
+    border: 1px solid #f2d98b;
+}
+
+.achievement > span {
+    font-size: 30px;
+}
+
+.achievement small {
+    display: block;
+
+    font-size: 10px;
+
+    color: #888;
+
+    letter-spacing: 1px;
+}
+
+.achievement strong {
+    display: block;
+
+    margin-top: 4px;
+
+    font-size: 19px;
+
+    color: #c88a00;
+}
+
+
+/* =========================
+   HIGHLIGHTS
+========================= */
+
+.highlights-section {
+    background: #ffffff;
+}
+
+.highlight-grid {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+.highlight-card {
+    padding: 30px 22px;
+
+    text-align: center;
+
+    background: #fffaf7;
+
+    border-radius: 20px;
+
+    border: 1px solid #f0e1dc;
+
+    transition: 0.3s;
+}
+
+.highlight-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 30px rgba(230, 57, 70, 0.12);
+
+    border-color: #e63946;
+}
+
+.highlight-icon {
+    font-size: 38px;
+
+    margin-bottom: 15px;
+}
+
+.highlight-card h3 {
+    margin-bottom: 10px;
+}
+
+.highlight-card p {
+    color: #777;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================
+   FINAL ACHIEVEMENT
+========================= */
+
+.achievement-section {
+    padding: 90px 20px;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #ffcf70,
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #e63946,
+            #f77f00
+        );
+
+    color: white;
+}
+
+.achievement-content > span {
+    font-size: 12px;
+
+    letter-spacing: 3px;
+
+    font-weight: 800;
+}
+
+.achievement-content h2 {
+    margin: 15px 0;
+
+    font-size: 50px;
+}
+
+.achievement-content p {
+    max-width: 650px;
+
+    margin: auto;
+
+    color: #fff7e8;
+
+    line-height: 1.8;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.event-navigation {
+    padding: 50px 8%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background: #fffaf7;
+}
+
+.back-btn,
+.next-btn {
+    padding: 13px 25px;
+
+    border-radius: 30px;
+
+    text-decoration: none;
+
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+.back-btn {
+    color: #e63946;
+
+    border: 1px solid #e63946;
+
+    background: white;
+}
+
+.next-btn {
+    color: white;
+
+    background: linear-gradient(
+        135deg,
+        #e63946,
+        #f77f00
+    );
+
+    box-shadow: 0 8px 20px rgba(230, 57, 70, 0.2);
+}
+
+.back-btn:hover,
+.next-btn:hover {
+    transform: translateY(-4px);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 35px 20px;
+
+    text-align: center;
+
+    background: #241719;
+
+    color: white;
+}
+
+footer h3 {
+    margin-bottom: 8px;
+}
+
+footer p {
+    color: #d9c8c8;
+
+    font-size: 14px;
+}
+
+footer .copyright {
+    margin-top: 15px;
+
+    font-size: 12px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .event-hero {
+        grid-template-columns: 1fr;
+
+        padding: 70px 7%;
+
+        text-align: center;
+    }
+
+    .hero-content {
+        margin: auto;
+    }
+
+    .hero-content > p {
+        margin: auto;
+    }
+
+    .event-image-box {
+        max-width: 600px;
+
+        margin: auto;
+    }
+
+    .achievement-badge {
+        text-align: left;
+    }
+
+    .creation-card {
+        grid-template-columns: 1fr;
+    }
+
+    .highlight-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .event-nav {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .creation-image img {
+        height: 280px;
+    }
+
+    .highlight-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .event-navigation {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    .achievement-content h2 {
+        font-size: 38px;
+    }
+}
